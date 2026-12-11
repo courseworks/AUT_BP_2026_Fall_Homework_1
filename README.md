@@ -14,7 +14,7 @@
 
 ## Table of Contents
 
-1. [Student Information Card](#1-student-information-card)
+1. [Cinema Ticket Generator](#1-cinema-ticket-generator)
 2. [Digit Reversal and Palindrome Checker](#2-digit-reversal-and-palindrome-checker)
 3. [Distance Between Two Points in 3D](#3-distance-between-two-points-in-3d)
 4. [The Precision Experiment](#4-the-precision-experiment)
@@ -22,33 +22,74 @@
 
 ---
 
-## 1. Student Information Card
+## 1. Cinema Ticket Generator
 
 ### Description
 
-Write a C program that receives a student's name (a single word), age, student ID, and GPA, then prints a formatted student information card.
+A cinema uses a computerized system to generate tickets for its customers.
+
+Write a C program that receives the following information:
+
+- **Movie ID:** A positive integer identifying the movie.
+- **Hall:** A single uppercase English letter.
+- **Row:** A positive integer representing the seat row.
+- **Seat:** A positive integer representing the seat number.
+- **Ticket Price:** A floating-point number representing the ticket price.
+
+Your program must print a formatted cinema ticket containing all the provided information.
+
+The ticket price must be displayed with exactly **two digits after the decimal point**. The row and seat numbers must always be displayed using **two digits**, adding a leading zero when necessary.
 
 ### Example Input/Output
 
 **Input**
 
 ```text
-Ali
-19
-403123456
-17.85
+205 B 7 12 150.5
 ```
 
 **Output**
 
 ```text
-===== STUDENT CARD =====
-Name       : Ali
-Age        : 19
-Student ID : 403123456
-GPA        : 17.85
-========================
+=========================
+      CINEMA TICKET
+=========================
+Movie ID : 205
+Hall     : B
+Seat     : B-07-12
+Price    : 150.50
+=========================
 ```
+
+#### Another Example
+
+**Input**
+
+```text
+108 A 12 3 85
+```
+
+**Output**
+
+```text
+=========================
+      CINEMA TICKET
+=========================
+Movie ID : 108
+Hall     : A
+Seat     : A-12-03
+Price    : 85.00
+=========================
+```
+
+### Constraints
+
+- `1 ≤ Movie ID ≤ 9999`
+- Hall is a single uppercase English letter (`A`–`Z`).
+- `1 ≤ Row, Seat ≤ 99`
+- `0 ≤ Ticket Price ≤ 10000`
+
+All input values are guaranteed to satisfy the given constraints.
 
 ---
 
@@ -192,6 +233,8 @@ XYZ
 ```text
 Encoded message: ABC
 ```
+
+---
 
 ## Final Note
 
